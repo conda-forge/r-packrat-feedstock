@@ -3,7 +3,7 @@
 
 package:
   name: r-packrat
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: db73e62a5c536fd16b6549a61d0dd109eff4f94ac6236c52de53bde2230f81d6
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
